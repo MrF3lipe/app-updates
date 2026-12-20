@@ -3,12 +3,12 @@
   "app": "com.cuartel.cg_mobile",
   "variants": {
     "universal": {
-      "version": "0.9.0",
-      "versionCode": 28,
+      "version": "0.10.0",
+      "versionCode": 29,
       "apk": {
-        "url": "https://github.com/MrF3lipe/app-updates/releases/download/cg-mobile-v0.9.0-28/cg-mobile-28.apk",
-        "sha256": "80d3c4c05e884735f39f435dca976ec81d7e388a1b6a37e3ed86c6c4cb2d433c",
-        "size": 76209402
+        "url": "https://github.com/MrF3lipe/app-updates/releases/download/cg-mobile-v0.10.0-29/cg-mobile-29.apk",
+        "sha256": "8d66da6a7709158cde595663f7e8402a2143bea8297fcabd7ea8be1bc4d55ba9",
+        "size": 76406978
       }
     }
   }
